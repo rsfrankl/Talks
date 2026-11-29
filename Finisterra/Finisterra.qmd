@@ -244,7 +244,7 @@ People move in and out of areas selectively; some places see net in-migration wh
 
 ##
 
-![](images/immigration.png){fig-align="center" width="80%"}
+![Source: https://www.theguardian.com/world/ng-interactive/2025/feb/18/europes-population-crisis-see-how-your-country-compares-visualised](images/immigration.png){fig-align="center" width="80%"}
 
 ## Another demographic factor: ageing and age structure
 

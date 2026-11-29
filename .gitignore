@@ -9,3 +9,5 @@
 
 **/*.quarto_ipynb
 .positai
+.RData*
+.Rhistory

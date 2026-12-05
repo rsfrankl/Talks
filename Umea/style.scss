@@ -1,0 +1,129 @@
+/*-- scss:defaults --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=IBM+Plex+Mono&display=swap');
+
+$body-bg: #fbfbfb;
+$body-color: #4e5767;
+$link-color: #996b35;
+$presentation-title-slide-text-align: left;
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono&display=swap');
+
+// fonts
+$font-family-sans-serif: "IBM Plex Sans", sans-serif;
+$presentation-heading-font: "Bricolage Grotesque", sans-serif;
+$presentation-heading-font-weight: 800;
+$font-family-monospace: "IBM Plex Mono", monospace;
+$presentation-h1-font-size: 50px;
+$presentation-h2-font-size: 40px;
+
+/*-- scss:rules --*/
+
+.reveal .title-slide .date,
+.reveal .quarto-title-block .date {
+  display: none;
+}
+
+.reveal .slides .title {
+  font-size: 70px !important;
+  text-align: left !important;
+  color: #46859e !important;
+  line-height: 75px !important;
+}
+
+.subtitle {
+  font-size: 30px !important;
+  text-align: left !important;
+  color: #4e5767 !important;
+  line-height: 35px !important;
+}
+
+.quarto-title-author-name {
+  font-size: 30px;
+  text-align: left !important;
+  color: #4e5767 !important;
+  line-height: 40px !important;
+}
+
+.reveal .institute {
+  font-size: 30px;
+  text-align: left;
+  color: #4e5767 !important;
+  line-height: 40px !important;
+}
+
+.reveal .aside-footnotes {
+  font-size: 10px;
+  text-align: left;
+  color: #4e5767 !important;
+  line-height: 25px !important;
+}
+
+.reveal .slide aside {
+  font-size: 10px;
+  text-align: left;
+  color: #4e5767 !important;
+  line-height: 25px !important;
+}
+
+.date {
+  font-size: 25px;
+  text-align: left;
+  color: #4e5767 !important;
+}
+
+.reveal .footer {
+  font-size: 0.30em !important;
+  color: #4e5767;
+}
+
+.slides {
+    font-size: 30px;
+    color: #4e5767 !important;
+}
+
+.reveal .slide-number {
+    font-size: 10px !important;
+    color: #4e5767 !important;
+}
+
+.slides h1 {
+  font-size: 42px !important;
+  color: #996b35;
+}
+
+.slides h2 {
+  font-size: 35px !important;
+  color: #46859e;
+}
+
+.slides h6 {
+    font-size: 25px !important;
+    font-weight: 100;
+    color: #4e5767 !important;
+}
+
+.caption{
+   text-align: center;
+   font-size: 15px !important;
+}
+
+.reveal ul.task-list li input[type="checkbox"] {
+  accent-color: #996b35;
+}
+
+.column figcaption,
+.column p.caption{
+   text-align: center;
+   font-size: 15px !important;
+}
+
+.reveal .quarto-figure-center figcaption {
+  text-align: center;
+  font-size: 15px !important;
+}
+
+.reveal .slides blockquote,
+.reveal .slides blockquote p {
+  color: $body-color !important;
+}

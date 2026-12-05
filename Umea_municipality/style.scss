@@ -1,0 +1,51 @@
+/*-- scss:defaults --*/
+
+$body-bg: #fbfbfb;
+$body-color: #4e5767;
+$link-color: #800020;
+$presentation-heading-color: $body-color;
+$presentation-title-slide-text-align: left;
+
+// fonts and sizes
+$font-family-sans-serif: "Futura", "Jost", sans-serif;
+$presentation-font-size-root: 30px;
+$presentation-h1-font-size: 50px;
+$presentation-h2-font-size: 45px;
+
+/*-- scss:rules --*/
+
+// title slide
+.reveal .title-slide .date,
+.reveal .quarto-title-block .date { display: none; }
+
+.reveal .slides .title {
+  font-size: 100px !important;
+  line-height: 1;
+}
+.reveal .subtitle                 { font-size: 30px !important; line-height: 35px; }
+.reveal .quarto-title-author-name,
+.reveal .institute                { font-size: 40px; line-height: 40px; }
+
+// headings
+.reveal .slides h1 { color: #800020; }
+.reveal .slides h6 { font-size: 25px; font-weight: 100; }
+
+// small text
+.reveal .aside-footnotes { font-size: 20px; line-height: 25px; }
+.reveal .slide aside     { font-size: 25px; line-height: 25px; }
+.reveal .footer { font-size: 12px !important; color: $body-color; }
+.reveal .slide-number {
+  font-family: $font-family-sans-serif !important;
+  font-size: 10px !important;
+  color: $body-color !important;
+}
+
+// captions
+.reveal .caption,
+.reveal figcaption {
+  text-align: center;
+  font-size: 15px !important;
+  color: $body-color !important;
+}
+
+.reveal ul.task-list li input[type="checkbox"] { accent-color: #800020; }

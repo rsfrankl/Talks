@@ -2,7 +2,7 @@
 title: "We’re [Nowhere]{style='color: #800020;'} Without People in Regional Science"
 author: Rachel Franklin (@rsfrankl)
 institute: Center for Geographic Analysis | Harvard University
-date: 2026-11-19
+date: 2026-12-03
 description: Annual Lecture in Regional Science, CERUM, Umeå University, Sweden
 format: 
   revealjs:
